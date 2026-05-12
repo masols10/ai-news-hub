@@ -1,0 +1,10 @@
+/* Minimal styles - using Tailwind CSS for most styling */
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
